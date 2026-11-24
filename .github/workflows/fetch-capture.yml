@@ -1,0 +1,79 @@
+name: fetch-capture
+
+# requests/<案件名>/<YYYYMMDD>/<名前>.txt に画像URLを1行書いて push すると、
+# Firecrawl の保存先からだけ画像を取得し、captures/<案件名>/<YYYYMMDD>/<名前>.<拡張子> に保存する。
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "requests/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lp-captures-write
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch requested images
+        shell: bash
+        run: |
+          set -uo pipefail
+          ALLOWED='^https://storage\.googleapis\.com/firecrawl-scrape-media/[A-Za-z0-9._~%/?=&+-]+$'
+          SAFE='^[A-Za-z0-9_-]{1,64}$'
+          MAX_BYTES=$((40 * 1024 * 1024))
+          shopt -s nullglob globstar
+          mkdir -p logs
+          LOG="logs/$(date -u +%Y%m%d).log"
+
+          for req in requests/**/*.txt; do
+            IFS='/' read -r _ project day file <<< "$req"
+            name="${file%.txt}"
+            # パスの各部分を検査（案件名・名前は英数字と - _ のみ、日付は8桁）
+            if ! [[ "$project" =~ $SAFE && "$name" =~ $SAFE && "$day" =~ ^[0-9]{8}$ ]]; then
+              echo "$(date -u +%FT%TZ) REJECT bad-path $req" >> "$LOG"; git rm -q "$req"; continue
+            fi
+            url="$(head -n1 "$req" | tr -d '\r[:space:]')"
+            # Firecrawl の保存先以外は取得しない
+            if ! [[ "$url" =~ $ALLOWED ]]; then
+              echo "$(date -u +%FT%TZ) REJECT bad-url $req" >> "$LOG"; git rm -q "$req"; continue
+            fi
+            tmp="$(mktemp)"
+            # リダイレクトは追わない（別の場所へ飛ばされないように）
+            code="$(curl -sS --proto '=https' --max-redirs 0 --max-time 120 \
+                    --max-filesize "$MAX_BYTES" -o "$tmp" -w '%{http_code}' "$url" || echo 000)"
+            if [[ "$code" != "200" ]]; then
+              echo "$(date -u +%FT%TZ) FAIL http-$code $req" >> "$LOG"; rm -f "$tmp"; git rm -q "$req"; continue
+            fi
+            # 中身が画像かを先頭バイトで確認
+            mime="$(file -b --mime-type "$tmp")"
+            case "$mime" in
+              image/png) ext=png ;; image/jpeg) ext=jpg ;; image/webp) ext=webp ;;
+              *) echo "$(date -u +%FT%TZ) REJECT not-image($mime) $req" >> "$LOG"; rm -f "$tmp"; git rm -q "$req"; continue ;;
+            esac
+            dest="captures/$project/$day/$name.$ext"
+            mkdir -p "$(dirname "$dest")"
+            mv "$tmp" "$dest"
+            git add "$dest"
+            git rm -q "$req"
+            echo "$(date -u +%FT%TZ) OK $dest" >> "$LOG"
+          done
+          git add logs
+
+      - name: Commit
+        shell: bash
+        run: |
+          git config user.name "lp-captures-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -q -m "captures: 画像を保存"
+            git push -q
+          fi
