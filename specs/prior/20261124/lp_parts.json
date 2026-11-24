@@ -1,0 +1,1054 @@
+{
+ "project": "prior",
+ "category": "allinone-skincare",
+ "category_name": "オールインワン化粧品",
+ "date": "2026-11-24",
+ "lps": [
+  {
+   "id": "PR01",
+   "brand": "資生堂 プリオール",
+   "page": "薬用 うるおい美リフトゲル／薬用 リンクル美コルセットゲル n",
+   "url": "https://www.shiseido.co.jp/pr/promotion/26aw/allinone/",
+   "page_type": "特設LP",
+   "shot": "captures/prior/20261124/allinone-lp.png",
+   "x_range": [
+    815,
+    1315
+   ],
+   "parts": [
+    {
+     "no": 1,
+     "y": [
+      0,
+      700
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "メインビジュアル",
+     "consumer": [
+      "保湿",
+      "ハリ",
+      "信用・評判"
+     ],
+     "unconfirmed": [
+      "大人",
+      "弾力",
+      "うるおい"
+     ],
+     "elements": [
+      "E01"
+     ],
+     "expressions": [
+      "X01",
+      "X02",
+      "X11"
+     ],
+     "heading": "うるおい貯めこみ、ハリ・弾力　大人のオールインワン",
+     "body": "モデル写真と2商品のパッケージ",
+     "image_text": "オールインワン売上第1位＊ブランド（バッジ）",
+     "source": "両方",
+     "evidence": "※インテージSRI＋制度品オールインワン(クリーム・美容液)市場メインシリーズランキング 2025年4月～2026年4月推計販売金額",
+     "note": "バッジの文字は代替テキストでも取得できた"
+    },
+    {
+     "no": 2,
+     "y": [
+      700,
+      1340
+     ],
+     "fv": "一部",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "通販",
+      "値段・買える場所"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E09",
+      "E18"
+     ],
+     "expressions": [
+      "X01",
+      "X11"
+     ],
+     "heading": "薬用 うるおい美リフトゲル／薬用 リンクル美コルセットゲル n",
+     "body": "3,850円（税込）／7,590円（税込）、オンラインストアで購入、お近くの店舗を探す",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "販売名・参考小売価格の注記",
+     "note": ""
+    },
+    {
+     "no": 3,
+     "y": [
+      1340,
+      2390
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "商品選択ガイド",
+     "consumer": [
+      "時短",
+      "ハリ",
+      "保湿",
+      "シミ",
+      "効果（シワ・ハリ・シミ）",
+      "選び方（年代・違い・使い方）"
+     ],
+     "unconfirmed": [
+      "シワ改善",
+      "エイジングケア",
+      "7つの機能"
+     ],
+     "elements": [
+      "E14",
+      "E02",
+      "E07"
+     ],
+     "expressions": [
+      "X09",
+      "X01",
+      "X11"
+     ],
+     "heading": "肌悩みに合わせて選べる！2つの大人のオールインワン",
+     "body": "1品で7つの機能。時短しながら、本格エイジングケア。うるおい・ハリ対策（美リフトゲル）／うるおい・ハリ対策＋シワ改善・シミ予防（コルセットゲル）",
+     "image_text": "ベスコス受賞（コルセットゲルの写真上のバッジ）",
+     "source": "両方",
+     "evidence": "※エイジングケアとは年齢に応じたうるおいケア",
+     "note": "バッジはテキスト取得で抜けていた"
+    },
+    {
+     "no": 4,
+     "y": [
+      2390,
+      3200
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "保湿",
+      "ハリ"
+     ],
+     "unconfirmed": [
+      "もっちり",
+      "貯水",
+      "大人"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [],
+     "heading": "大人のもっちり貯水オールインワン",
+     "body": "うるおい・ハリ対策。薬用 うるおい美リフトゲル（医薬部外品）",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 5,
+     "y": [
+      3200,
+      3420
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "機能一覧",
+     "consumer": [
+      "下地"
+     ],
+     "unconfirmed": [
+      "7つの機能"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "7つの機能",
+     "body": "化粧水・乳液・美容液・マッサージ・クリーム・パック・化粧下地",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": "画像の代替テキストで取得"
+    },
+    {
+     "no": 6,
+     "y": [
+      3420,
+      4920
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "乾燥",
+      "保湿",
+      "ハリ"
+     ],
+     "unconfirmed": [
+      "角層",
+      "ごわつき",
+      "水艶"
+     ],
+     "elements": [
+      "E06",
+      "E07"
+     ],
+     "expressions": [
+      "X04",
+      "X05",
+      "X06",
+      "X11"
+     ],
+     "heading": "乾いてしかたのない肌に　貯水成分＊配合でもっちりとした水艶のハリ感へ",
+     "body": "大人の肌は角層が厚く硬くなりやすい。そんなごわつく角層にも貯水成分がうるおいをたっぷり貯めこむから水艶のハリ感へ",
+     "image_text": "＼そんなごわつく角層にも／、貯水成分（泡の図）、ペンギンのキャラクター",
+     "source": "両方",
+     "evidence": "＊貯水成分の成分名（エリスリトールほか）",
+     "note": "キャラクターは画像でしか分からない"
+    },
+    {
+     "no": 7,
+     "y": [
+      4960,
+      5340
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "動画",
+     "consumer": [
+      "保湿"
+     ],
+     "unconfirmed": [
+      "もっちり",
+      "貯水"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [
+      "X05"
+     ],
+     "heading": "動画で詳しく見る",
+     "body": "",
+     "image_text": "もっちり貯水オールインワン（サムネイル）",
+     "source": "画像",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 8,
+     "y": [
+      5360,
+      6190
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "成分",
+     "consumer": [
+      "保湿",
+      "ハリ"
+     ],
+     "unconfirmed": [
+      "エイジングケア",
+      "ヒアルロン酸"
+     ],
+     "elements": [
+      "E05",
+      "E06"
+     ],
+     "expressions": [
+      "X08",
+      "X06",
+      "X11"
+     ],
+     "heading": "本格エイジングケアとして　プリオールが厳選",
+     "body": "高保湿型ヒアルロン酸＊、膨張型ハリ成分EX＊。高保湿型ヒアルロン酸の効果",
+     "image_text": "水分／高保湿型ヒアルロン酸（図の凡例）、肌イメージ（角層）",
+     "source": "両方",
+     "evidence": "＊成分名と働き（保湿・ハリ保湿）",
+     "note": ""
+    },
+    {
+     "no": 9,
+     "y": [
+      6190,
+      7240
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "成分",
+     "consumer": [
+      "保湿",
+      "肌荒れ"
+     ],
+     "unconfirmed": [
+      "角層",
+      "浸透"
+     ],
+     "elements": [
+      "E05"
+     ],
+     "expressions": [
+      "X08",
+      "X11"
+     ],
+     "heading": "さらに！こだわりの成分配合",
+     "body": "うるおいをめぐらせる明日葉エキスGL＋使うたびに肌を整える薬用 抗肌あれ有効成分。角層深く浸透　うるおいをしっかり留め、逃さない！",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "＊1 明日葉エキス、グリセリン：保湿　＊2 グリチルリチン酸ジカリウム",
+     "note": ""
+    },
+    {
+     "no": 10,
+     "y": [
+      7240,
+      7960
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "口コミ",
+     "consumer": [
+      "50代",
+      "70代",
+      "信用・評判",
+      "使い心地（べたつき・保湿）"
+     ],
+     "unconfirmed": [
+      "なじみ"
+     ],
+     "elements": [
+      "E03"
+     ],
+     "expressions": [
+      "X03",
+      "X11"
+     ],
+     "heading": "嬉しいお声をご紹介！",
+     "body": "スーッとなじみます（50代女性）／初体験：これ一つなんて信じていませんでした（70代女性）",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※個人の感想　※資生堂オンラインストアより抜粋",
+     "note": ""
+    },
+    {
+     "no": 11,
+     "y": [
+      7990,
+      8400
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "動画",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E16"
+     ],
+     "expressions": [],
+     "heading": "TVCM",
+     "body": "CM動画（非公開設定で再生不可）",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 12,
+     "y": [
+      8400,
+      9230
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "通販",
+      "値段・買える場所",
+      "続けて買えるか（販売終了・詰め替え）"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E09",
+      "E11",
+      "E15"
+     ],
+     "expressions": [
+      "X01",
+      "X10",
+      "X11"
+     ],
+     "heading": "薬用 うるおい美リフトゲル",
+     "body": "本体125mL 3,850円／つめかえ用105mL 3,190円／定期お届けサービス：3回お届けごとに本体1本プレゼント",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "参考小売価格の注記",
+     "note": ""
+    },
+    {
+     "no": 13,
+     "y": [
+      9280,
+      9990
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "シミ",
+      "時短",
+      "効果（シワ・ハリ・シミ）"
+     ],
+     "unconfirmed": [
+      "シワ改善"
+     ],
+     "elements": [
+      "E07",
+      "E17"
+     ],
+     "expressions": [
+      "X11"
+     ],
+     "heading": "シワ改善＆シミ予防の　W効果がこれ1品で",
+     "body": "うるおい・ハリ対策＋シワ改善・シミ予防。薬用 リンクル美コルセットゲル n（医薬部外品）",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※メラニンの生成を抑え、シミ・そばかすを防ぐこと",
+     "note": ""
+    },
+    {
+     "no": 14,
+     "y": [
+      10000,
+      10420
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [
+      "信用・評判"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E02"
+     ],
+     "expressions": [
+      "X02",
+      "X01"
+     ],
+     "heading": "ベストコスメ受賞",
+     "body": "美ST SSTベストコスメ大賞 2026年上半期 スキンケア部門 オールインワン賞2位",
+     "image_text": "美ST COSME GP ロゴ",
+     "source": "両方",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 15,
+     "y": [
+      10450,
+      10620
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "機能一覧",
+     "consumer": [],
+     "unconfirmed": [
+      "7つの機能",
+      "アイクリーム"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "7つの機能",
+     "body": "化粧水・乳液・美容液・マッサージ・クリーム・パック・アイクリーム",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": "2商品目は化粧下地ではなくアイクリーム"
+    },
+    {
+     "no": 16,
+     "y": [
+      10640,
+      11440
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "成分",
+     "consumer": [
+      "美白",
+      "ハリ",
+      "保湿",
+      "効果（シワ・ハリ・シミ）"
+     ],
+     "unconfirmed": [
+      "シワ改善",
+      "ナイアシンアミド"
+     ],
+     "elements": [
+      "E05"
+     ],
+     "expressions": [
+      "X08",
+      "X06",
+      "X11"
+     ],
+     "heading": "プリオールこだわりの　厳選成分配合",
+     "body": "シワ改善＆美白有効成分 ナイアシンアミド、高保湿型ヒアルロン酸GL（角層柔軟保湿成分）、膨張型ハリ成分EX（ハリ保湿成分）",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "＊1・＊2 成分名と働き、※美白の定義",
+     "note": ""
+    },
+    {
+     "no": 17,
+     "y": [
+      11480,
+      12030
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "技術",
+     "consumer": [
+      "効果（シワ・ハリ・シミ）"
+     ],
+     "unconfirmed": [
+      "シワ",
+      "カプセル技術"
+     ],
+     "elements": [
+      "E06"
+     ],
+     "expressions": [
+      "X07",
+      "X06",
+      "X11"
+     ],
+     "heading": "さらに！成分のなじみをサポートする　先進のカプセル技術＊でシワにググっと入り込む",
+     "body": "",
+     "image_text": "肌イメージ（角層）の図",
+     "source": "両方",
+     "evidence": "＊微細構造でなじみをサポート",
+     "note": ""
+    },
+    {
+     "no": 18,
+     "y": [
+      12070,
+      12520
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "口コミ",
+     "consumer": [
+      "時短",
+      "信用・評判",
+      "使い心地（べたつき・保湿）"
+     ],
+     "unconfirmed": [
+      "なじみ"
+     ],
+     "elements": [
+      "E03"
+     ],
+     "expressions": [
+      "X03",
+      "X11"
+     ],
+     "heading": "嬉しいお声をご紹介！",
+     "body": "スーッとなじみます：軽やかなクリームで肌馴染みも良く…時短にもなるので使いやすい",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※Ripreのモニターキャンペーン投稿の抜粋",
+     "note": "年代表示なし"
+    },
+    {
+     "no": 19,
+     "y": [
+      12530,
+      13560
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "通販",
+      "値段・買える場所",
+      "続けて買えるか（販売終了・詰め替え）"
+     ],
+     "unconfirmed": [
+      "お試し"
+     ],
+     "elements": [
+      "E09",
+      "E10",
+      "E11",
+      "E15"
+     ],
+     "expressions": [
+      "X01",
+      "X10",
+      "X11"
+     ],
+     "heading": "薬用 リンクル美コルセットゲル n",
+     "body": "数量限定 約1ヵ月分のお試し容量 3,795円／本体90g 7,590円／つめかえ用90g 6,930円／定期お届け：3回ごとに本体1本プレゼント",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "＊使用方法にそった目安、参考小売価格の注記",
+     "note": ""
+    },
+    {
+     "no": 20,
+     "y": [
+      13600,
+      14560
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "使い方",
+     "consumer": [
+      "選び方（年代・違い・使い方）"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E13"
+     ],
+     "expressions": [
+      "X06"
+     ],
+     "heading": "使い方",
+     "body": "洗顔後、顔全体にていねいに広げ、なじませます。手のひらにポンプ1回押し分／指先に適量。使用手順（朝・夜）",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 21,
+     "y": [
+      14560,
+      15235
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "購入導線・フッター",
+     "consumer": [
+      "通販"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E18"
+     ],
+     "expressions": [],
+     "heading": "購入する",
+     "body": "お近くの取扱店舗、資生堂オンラインストア、お客さま窓口",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "GO01",
+   "brand": "コーセーコスメポート グレイスワン",
+   "page": "薬用リンクル リペアジェル",
+   "url": "https://www.grace-one.com/product/index.html",
+   "page_type": "商品ページ",
+   "shot": "captures/graceone/20261124/wrinkle-repair-gel-lp.png",
+   "x_range": [
+    380,
+    1540
+   ],
+   "parts": [
+    {
+     "no": 1,
+     "y": [
+      160,
+      280
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "ヘッダー・商品名",
+     "consumer": [],
+     "unconfirmed": [
+      "特濃"
+     ],
+     "elements": [
+      "E17"
+     ],
+     "expressions": [],
+     "heading": "特濃　グレイス ワン　薬用リンクル　リペアジェル（医薬部外品）",
+     "body": "",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 2,
+     "y": [
+      280,
+      410
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "キャッチコピー",
+     "consumer": [
+      "シミ",
+      "時短",
+      "効果（シワ・ハリ・シミ）"
+     ],
+     "unconfirmed": [
+      "シワ改善",
+      "エイジングケア"
+     ],
+     "elements": [
+      "E07",
+      "E17"
+     ],
+     "expressions": [
+      "X11"
+     ],
+     "heading": "医薬部外品へパワーアップ　シワ改善とシミ対策※1をこれ1品で叶える　極上プレミアムエイジングケア★",
+     "body": "",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※1 乾燥によるメラニンの生成を抑え、シミ・ソバカスを防ぐ　★年齢に応じたケア",
+     "note": ""
+    },
+    {
+     "no": 3,
+     "y": [
+      410,
+      780
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "メインビジュアル",
+     "consumer": [
+      "時短",
+      "美白"
+     ],
+     "unconfirmed": [
+      "1品8役"
+     ],
+     "elements": [
+      "E07",
+      "E18"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "（見出しなし）",
+     "body": "商品写真とテクスチャー、ご購入はこちら",
+     "image_text": "らくちんキレイの1品8役！（化粧水・シワ改善美容液・美白美容液・乳液・クリーム・パック・マッサージ・アイクリーム）、商品の特性上、橙色をおびています。",
+     "source": "両方",
+     "evidence": "",
+     "note": "1品8役の円図は画像でしか分からない。商品写真の代替テキストが旧商品名（濃潤リペアジェル EX）のまま"
+    },
+    {
+     "no": 4,
+     "y": [
+      780,
+      1050
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "使い心地（べたつき・保湿）"
+     ],
+     "unconfirmed": [
+      "復元ジェル"
+     ],
+     "elements": [
+      "E06",
+      "E08"
+     ],
+     "expressions": [
+      "X07",
+      "X06",
+      "X11"
+     ],
+     "heading": "復元するジェル",
+     "body": "",
+     "image_text": "ぷるるんっ！（指でへこませたジェルが戻る前後の写真）",
+     "source": "両方",
+     "evidence": "復元ジェルとは、製剤の特性のこと",
+     "note": "吹き出しは画像でしか分からない"
+    },
+    {
+     "no": 5,
+     "y": [
+      1080,
+      1560
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "成分",
+     "consumer": [
+      "シミ",
+      "美白",
+      "保湿",
+      "ハリ",
+      "効果（シワ・ハリ・シミ）"
+     ],
+     "unconfirmed": [
+      "シワ改善",
+      "ナイアシンアミド",
+      "コラーゲン"
+     ],
+     "elements": [
+      "E05"
+     ],
+     "expressions": [
+      "X08",
+      "X11"
+     ],
+     "heading": "シワ改善×シミ対策　有効成分「ナイアシンアミド」新配合！",
+     "body": "シワ改善とシミ対策を1品で叶える極上プレミアムエイジングケア。シワ改善＋美白有効成分 ナイアシンアミド／うるおいリフト×ハリツヤ成分 2種のコラーゲン・3種のヒアルロン酸GL／赤の贅沢保湿成分 アスタキサンチン・カメリアオイル・ローズヒップエキス・バラ花エキスGL",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "※2・※3 コラーゲンとヒアルロン酸の成分名",
+     "note": ""
+    },
+    {
+     "no": 6,
+     "y": [
+      1570,
+      1760
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "時短",
+      "ハリ",
+      "保湿",
+      "使い心地（べたつき・保湿）"
+     ],
+     "unconfirmed": [
+      "弾力",
+      "ツヤ",
+      "とろける"
+     ],
+     "elements": [
+      "E07",
+      "E08"
+     ],
+     "expressions": [
+      "X07",
+      "X01",
+      "X11"
+     ],
+     "heading": "洗顔後すぐ、らくちんキレイの1品8役 オールインワンジェル。",
+     "body": "ピンッ! 弾力感のあるハリツヤ肌へ。肌に伸ばした瞬間にとろけるようになじみ、うるおいを密封する復元ジェル",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "＊製剤の特性のこと",
+     "note": ""
+    },
+    {
+     "no": 7,
+     "y": [
+      1760,
+      1840
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "香り"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E08"
+     ],
+     "expressions": [],
+     "heading": "華やかなローズフローラルの香り",
+     "body": "",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 8,
+     "y": [
+      1880,
+      2240
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "使い方",
+     "consumer": [
+      "選び方（年代・違い・使い方）"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E13"
+     ],
+     "expressions": [
+      "X06"
+     ],
+     "heading": "〈ご使用方法〉",
+     "body": "洗顔後、指先にパール粒2～3個ほどの量をとり、あご・両頬・鼻・ひたいの5ヶ所においてから顔・首すじまでのばす。最後にハンドプレス",
+     "image_text": "塗る位置のイラスト",
+     "source": "両方",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 9,
+     "y": [
+      2340,
+      3000
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "続けて買えるか（販売終了・詰め替え）"
+     ],
+     "unconfirmed": [
+      "1品8役"
+     ],
+     "elements": [
+      "E15",
+      "E18"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "製品ラインナップ",
+     "body": "本体/100g、つめかえ/90g、ご購入はこちら（価格の表示なし）",
+     "image_text": "パッケージ：贅沢極上美容、1品8役、シワ改善×シミ対策、特濃コラーゲン復元ジェル、有効成分ナイアシンアミド・アスタキサンチン配合",
+     "source": "両方",
+     "evidence": "",
+     "note": "価格はLPに載っていない（購入先サイトで表示）"
+    },
+    {
+     "no": 10,
+     "y": [
+      3020,
+      4140
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "関連商品",
+     "consumer": [
+      "美白"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E15"
+     ],
+     "expressions": [],
+     "heading": "濃厚保湿シリーズ／薬用美白シリーズ",
+     "body": "シリーズの他商品14点へのリンク",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": ""
+    },
+    {
+     "no": 11,
+     "y": [
+      4200,
+      5698
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "購入導線・フッター",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E18"
+     ],
+     "expressions": [],
+     "heading": "Maison KOSE　ご購入はこちらから",
+     "body": "シリーズ別の商品リンク",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "firecrawl_log": [
+  {
+   "stage": "前回テスト",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown・images・screenshot・branding",
+   "target": "https://www.shiseido.co.jp/prior/",
+   "purpose": "プリオールLPの取得",
+   "result": "404（URLが古い）",
+   "credits": 1
+  },
+  {
+   "stage": "前回テスト",
+   "tool": "firecrawl_search",
+   "formats": "web・5件",
+   "target": "site:shiseido.co.jp プリオール 薬用 うるおい美リフトゲル",
+   "purpose": "LPのURL探し",
+   "result": "特設LPのURLを発見",
+   "credits": 2
+  },
+  {
+   "stage": "前回テスト",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown・images・screenshot・links",
+   "target": "https://www.shiseido.co.jp/pr/promotion/26aw/allinone/",
+   "purpose": "PR01の取得",
+   "result": "成功",
+   "credits": 1
+  },
+  {
+   "stage": "試作",
+   "tool": "firecrawl_search",
+   "formats": "web・5件",
+   "target": "site:kosecosmeport.co.jp グレイスワン 薬用リンクル リペアジェル",
+   "purpose": "競合LPのURL探し",
+   "result": "LPは見つからず",
+   "credits": 2
+  },
+  {
+   "stage": "試作",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown・links・screenshot",
+   "target": "https://www.kosecosmeport.co.jp/graceone/",
+   "purpose": "競合LPの取得（推測URL）",
+   "result": "404",
+   "credits": 1
+  },
+  {
+   "stage": "試作",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown・links・screenshot",
+   "target": "https://www.grace-one.com/",
+   "purpose": "競合LPの取得",
+   "result": "ブランドのトップで対象外",
+   "credits": 1
+  },
+  {
+   "stage": "試作",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown・screenshot",
+   "target": "https://www.grace-one.com/product/index.html",
+   "purpose": "GO01の取得",
+   "result": "成功",
+   "credits": 1
+  }
+ ]
+}

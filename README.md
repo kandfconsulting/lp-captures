@@ -19,3 +19,11 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
 ## 保存期間
 
 - cleanup が毎日、日付フォルダが90日より前の画像とログを削除する
+
+## LPパーツDB（スキル lp-parts-db）の道具
+
+- `tools/ruler.py`：全画面スクリーンショットに目盛りを入れて分割し、パーツの境目（上端・下端のpx）を決める
+- `tools/contact_sheet.py`：切り抜き画像を一覧にして、境目のずれを確かめる
+- `tools/build_lp_parts_db.py`：`specs/<案件>/<日付>/lp_parts.json` から LPパーツDB（Excel）を作る。消費者の言葉は dictionary-jp のカテゴリ辞書、分類は dictionary-jp の `common/lp_elements.json` を読む
+- `specs/`：案件ごとのパーツ分解の結果（JSON）。Excel を作り直すときの元データ
+- 例：`specs/prior/20261124/lp_parts.json`（プリオール特設LPとグレイスワン商品ページ、32パーツ）
