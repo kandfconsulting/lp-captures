@@ -1,0 +1,925 @@
+{
+ "project": "mametetsu",
+ "category": "iron-supplement",
+ "category_name": "鉄分サプリ",
+ "date": "2026-11-26",
+ "lps": [
+  {
+   "id": "L01",
+   "brand": "レピール（自社）",
+   "page": "レピールまめ鉄 パウダー",
+   "url": "https://lepeelorganics.jp/shop/products/peas-ma-teiki30-2980",
+   "page_type": "商品ページ",
+   "shot": "captures/mametetsu/20261126/l01-lepeel.png",
+   "x_range": [
+    400,
+    1520
+   ],
+   "parts": [
+    {
+     "no": 1,
+     "y": [
+      60,
+      430
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "ヘッダー・商品名",
+     "consumer": [
+      "フェリチン鉄"
+     ],
+     "unconfirmed": [
+      "世界初",
+      "国内唯一",
+      "えんどう豆",
+      "アレルゲンフリー"
+     ],
+     "elements": [
+      "E01",
+      "E05"
+     ],
+     "expressions": [
+      "X01",
+      "X11"
+     ],
+     "heading": "レピールまめ鉄",
+     "body": "世界初のフェリチン鉄サプリが国内唯一えんどう豆使用・29品目アレルゲンフリーになってリニューアル。販売個数・売上No.1",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※アンチエイジング・プロ証明／同社調べ",
+     "note": "",
+     "themes": "S06／S13"
+    },
+    {
+     "no": 2,
+     "y": [
+      440,
+      1430
+     ],
+     "fv": "一部",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "定期購入・解約できるか（購入前）",
+      "値段・買える場所"
+     ],
+     "unconfirmed": [
+      "回数縛りなし"
+     ],
+     "elements": [
+      "E09",
+      "E10",
+      "E11",
+      "E12"
+     ],
+     "expressions": [
+      "X01",
+      "X10"
+     ],
+     "heading": "お得な定期コース",
+     "body": "初回3,218円（63%OFF）・2回目以降7,538円・送料無料・回数縛りなし・スキップ解約可・初回特典（BOOK・スプーン）",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "解約は次回発送の7日前までに電話",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 3,
+     "y": [
+      1440,
+      3100
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "関連商品",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E09",
+      "E15",
+      "E11"
+     ],
+     "expressions": [
+      "X10"
+     ],
+     "heading": "単品・LOVE&IRON・竹スプーン",
+     "body": "単品8,618円。定期初回にBOOKとスプーンをプレゼント",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 4,
+     "y": [
+      3110,
+      3180
+     ],
+     "fv": "",
+     "display": "閉じている",
+     "part_type": "成分",
+     "consumer": [
+      "葉酸",
+      "mg"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E05",
+      "E13",
+      "E17"
+     ],
+     "expressions": [
+      "X08"
+     ],
+     "heading": "摂取量の目安・原材料を見る",
+     "body": "スプーン1杯1500mgで鉄10.0mg・葉酸167μg。栄養機能食品",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "原材料欄に「えんどう豆抽出物：非遺伝子組み換え大豆」とあり、えんどう豆の訴求と食い違う",
+     "themes": ""
+    },
+    {
+     "no": 5,
+     "y": [
+      3250,
+      3960
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "キャッチコピー",
+     "consumer": [
+      "オーガニック"
+     ],
+     "unconfirmed": [
+      "アレルゲンフリー",
+      "日本一の安心"
+     ],
+     "elements": [
+      "E17"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "次に目指したのは、日本一の安心。",
+     "body": "オーガニックで29品目アレルゲンフリー 唯一無二のフェリチン鉄サプリへ",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": "",
+     "themes": "S13"
+    },
+    {
+     "no": 6,
+     "y": [
+      4000,
+      4900
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "キャッチコピー",
+     "consumer": [
+      "子ども",
+      "女性"
+     ],
+     "unconfirmed": [
+      "かくれ鉄不足"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [
+      "X04"
+     ],
+     "heading": "鉄分は食事だけでは足りない？／子どもと女性は鉄分を貯めるのが苦手",
+     "body": "鉄の必要量が特に多い子どもと女性。食事だけでは補うのが難しく、かくれ鉄不足になりやすい",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "C06／C05／S02"
+    },
+    {
+     "no": 7,
+     "y": [
+      4940,
+      5830
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "キャッチコピー",
+     "consumer": [
+      "鉄分補給",
+      "鉄分不足"
+     ],
+     "unconfirmed": [
+      "何を選べばいいか",
+      "健診結果"
+     ],
+     "elements": [
+      "E07"
+     ],
+     "expressions": [
+      "X04"
+     ],
+     "heading": "こんなお悩みはありませんか？",
+     "body": "鉄分補給、何を選べばいいかわからない／食事だけでは鉄分が不足している気がする／健診結果を見て鉄分が気になった",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "S01／C02／C04"
+    },
+    {
+     "no": 8,
+     "y": [
+      5850,
+      7130
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "対象・おすすめの人",
+     "consumer": [
+      "生理",
+      "成長期",
+      "ランニング",
+      "妊娠",
+      "妊婦"
+     ],
+     "unconfirmed": [
+      "かくれ鉄不足"
+     ],
+     "elements": [
+      "E07",
+      "E14"
+     ],
+     "expressions": [
+      "X04"
+     ],
+     "heading": "意外としらない鉄分のこと",
+     "body": "健康診断でもわからない「かくれ鉄不足」。月経のある女性・成長期のお子さま・ランニングなど運動習慣のある方・妊娠を考えている方・妊婦の方は毎日の鉄分ケアが特に重要",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "C07／C06／C03"
+    },
+    {
+     "no": 9,
+     "y": [
+      7150,
+      8730
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [
+      "フェリチン鉄",
+      "貯蔵鉄"
+     ],
+     "unconfirmed": [
+      "6年連続No.1",
+      "世界で初めて"
+     ],
+     "elements": [
+      "E01",
+      "E17"
+     ],
+     "expressions": [
+      "X01",
+      "X11"
+     ],
+     "heading": "貯蔵鉄に着目したフェリチン鉄サプリなら",
+     "body": "栄養補助食品（鉄）レピールまめ鉄。フェリチン鉄サプリ売上6年連続No.1。世界で初めて製品化",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "※フェリチン鉄サプリ比較（2019〜2025年）アンチエイジングプロ調べ",
+     "note": "上の本文では「栄養機能食品」、ここの画像では「栄養補助食品（鉄）」と表記がずれている",
+     "themes": "S06"
+    },
+    {
+     "no": 10,
+     "y": [
+      8780,
+      10620
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "技術",
+     "consumer": [
+      "フェリチン鉄",
+      "貯蔵鉄"
+     ],
+     "unconfirmed": [
+      "吸収率",
+      "活性酸素",
+      "カリフォルニア大学",
+      "ムカムカ"
+     ],
+     "elements": [
+      "E06",
+      "E07"
+     ],
+     "expressions": [
+      "X06",
+      "X04"
+     ],
+     "heading": "注目の鉄素材 フェリチン鉄とは？",
+     "body": "01 貯まる鉄に着目／02 吸収率が高い（吸収効率はトップクラス）／03 活性酸素がほとんど発生しない（よくあるムカムカの原因）",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "S06／S05／S13"
+    },
+    {
+     "no": 11,
+     "y": [
+      10660,
+      13200
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "オーガニック",
+      "葉酸",
+      "添加物"
+     ],
+     "unconfirmed": [
+      "特許配合",
+      "アガベイヌリン",
+      "えんどう豆"
+     ],
+     "elements": [
+      "E05",
+      "E06",
+      "E17"
+     ],
+     "expressions": [
+      "X08",
+      "X06",
+      "X11"
+     ],
+     "heading": "新レピールまめ鉄だけの3つの特徴 Point1 原料すべてがオーガニック作物由来",
+     "body": "原料はフェリチン鉄・葉酸・イヌリンの3つのみ。添加物を使用しない特許配合。成分表",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "※特許第7157496号",
+     "note": "",
+     "themes": "S13／S11"
+    },
+    {
+     "no": 12,
+     "y": [
+      13200,
+      13620
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "安全性（危険・副作用・体に合うか）"
+     ],
+     "unconfirmed": [
+      "アレルゲンフリー",
+      "大豆アレルギー",
+      "えんどう豆"
+     ],
+     "elements": [
+      "E05",
+      "E17"
+     ],
+     "expressions": [
+      "X11"
+     ],
+     "heading": "Point2 大豆を使わずにリニューアル アレルゲンフリーのフェリチン鉄サプリ",
+     "body": "えんどう豆由来にリニューアル。大豆アレルギーの方もお飲みいただけます",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "※28品目不使用",
+     "note": "Point2の注記は28品目、FVは29品目で数がずれている。原材料欄の「大豆」とも食い違う",
+     "themes": "S13"
+    },
+    {
+     "no": 13,
+     "y": [
+      13620,
+      14100
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "mg"
+     ],
+     "unconfirmed": [
+      "臨床試験",
+      "実感"
+     ],
+     "elements": [
+      "E05",
+      "E07"
+     ],
+     "expressions": [
+      "X01",
+      "X11"
+     ],
+     "heading": "Point3 「実感」を目指した鉄分量",
+     "body": "ヒト臨床試験で貯蔵鉄の回復が確認された10mgの鉄分",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "※試験名：鉄含有食品摂取による鉄代謝への影響",
+     "note": "効果に近い表現（表現の制約の確認が要る）",
+     "themes": "S13／C04"
+    },
+    {
+     "no": 14,
+     "y": [
+      14150,
+      15800
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [
+      "子ども"
+     ],
+     "unconfirmed": [
+      "開発者",
+      "カリフォルニア大学"
+     ],
+     "elements": [
+      "E04",
+      "E16"
+     ],
+     "expressions": [
+      "X02",
+      "X11"
+     ],
+     "heading": "鉄を必要とする子どもたちのために。",
+     "body": "カリフォルニア大学バークレー校のエリザベス・タイル教授が、子どもたちに安全な鉄素材をという想いで開発",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "C06"
+    },
+    {
+     "no": 15,
+     "y": [
+      15840,
+      17400
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "対象・おすすめの人",
+     "consumer": [
+      "オーガニック",
+      "ヴィーガン",
+      "妊活",
+      "妊娠",
+      "安全性（危険・副作用・体に合うか）",
+      "子供",
+      "薬・病院との関係（鉄剤・医薬品・持病）",
+      "添加物"
+     ],
+     "unconfirmed": [
+      "ナチュラル志向",
+      "鉄剤特有のニオイ",
+      "つわり",
+      "大豆アレルギー"
+     ],
+     "elements": [
+      "E14",
+      "E17"
+     ],
+     "expressions": [
+      "X03"
+     ],
+     "heading": "レピールまめ鉄はこんな方におすすめ",
+     "body": "サプリを避けていたナチュラル志向の方／妊活・妊娠中の女性に（つわり中も飲みやすい）／鉄剤や鉄サプリが辛い方に／アレルギーが心配な方（お子様にも）",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "C03／S13／C06"
+    },
+    {
+     "no": 16,
+     "y": [
+      17420,
+      19700
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "使い方",
+     "consumer": [
+      "タブレット",
+      "パウダー",
+      "効果・使い方の確認"
+     ],
+     "unconfirmed": [
+      "貯鉄習慣",
+      "コーヒー",
+      "加熱"
+     ],
+     "elements": [
+      "E13",
+      "E14",
+      "E15"
+     ],
+     "expressions": [
+      "X09",
+      "X06"
+     ],
+     "heading": "\"貯鉄習慣\"がつくれるまめ鉄活用法",
+     "body": "粒タイプとパウダータイプの使い分け。ドリンクと一緒に・食事に混ぜて・家族みんなで。OKの飲み方とご注意（長時間・100度以上の加熱）",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "S12／S02／S03"
+    },
+    {
+     "no": 17,
+     "y": [
+      19720,
+      20720
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "口コミ",
+     "consumer": [
+      "妊活",
+      "授乳",
+      "産後",
+      "成長期",
+      "ランナー"
+     ],
+     "unconfirmed": [
+      "実感"
+     ],
+     "elements": [
+      "E03"
+     ],
+     "expressions": [
+      "X03",
+      "X11"
+     ],
+     "heading": "フェリチン鉄サプリなら気になっていた鉄不足の改善を実感",
+     "body": "42歳 妊活中から授乳中も／39歳 成長期の娘に／38歳 ランナー",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "※個人の感想",
+     "note": "",
+     "themes": "C03／C08／C06"
+    },
+    {
+     "no": 18,
+     "y": [
+      20800,
+      21800
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [],
+     "unconfirmed": [
+      "満足度"
+     ],
+     "elements": [
+      "E01",
+      "E03"
+     ],
+     "expressions": [
+      "X01",
+      "X02",
+      "X11"
+     ],
+     "heading": "続けて実感。違うのは満足度",
+     "body": "購入者の96.9%が商品に満足",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "※2020年1月 購入者196名の調査",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 19,
+     "y": [
+      21820,
+      22159
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "購入導線・フッター",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E18",
+      "E19"
+     ],
+     "expressions": [],
+     "heading": "よくある質問・はじめての方へ・ショッピングガイド",
+     "body": "",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "",
+     "themes": ""
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "brand": "まめラボ",
+   "page": "ブランドサイト",
+   "url": "https://mamelab.jp/",
+   "page_type": "ブランドトップ",
+   "shot": "captures/mametetsu/20261126/l02-mamelab.png",
+   "x_range": [
+    0,
+    1920
+   ],
+   "parts": [
+    {
+     "no": 1,
+     "y": [
+      0,
+      1000
+     ],
+     "fv": "○",
+     "display": "開いている",
+     "part_type": "メインビジュアル",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E16"
+     ],
+     "expressions": [],
+     "heading": "MAME LAB",
+     "body": "ブランドロゴのみ",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 2,
+     "y": [
+      1000,
+      1660
+     ],
+     "fv": "一部",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [
+      "amazon",
+      "楽天"
+     ],
+     "unconfirmed": [],
+     "elements": [
+      "E02",
+      "E18"
+     ],
+     "expressions": [
+      "X02"
+     ],
+     "heading": "モンドセレクション 2年連続金賞受賞",
+     "body": "国際機関から認められた品質。Amazon・楽天・Yahoo!・Qoo10で購入",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 3,
+     "y": [
+      1680,
+      2400
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "商品・価格カード",
+     "consumer": [
+      "mg"
+     ],
+     "unconfirmed": [
+      "累計販売5万個"
+     ],
+     "elements": [
+      "E01",
+      "E02",
+      "E18"
+     ],
+     "expressions": [
+      "X01"
+     ],
+     "heading": "ご好評につきリニューアル／累計販売個数5万個突破",
+     "body": "パッケージ（1日の目安10.0mg・30日分）。OMOTENASHI SELECTION 2022。各ECサイトで販売中",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "S13"
+    },
+    {
+     "no": 4,
+     "y": [
+      2390,
+      2620
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "口コミ",
+     "consumer": [
+      "フェリチン鉄",
+      "飲みやすい",
+      "生理"
+     ],
+     "unconfirmed": [
+      "鉄特有の匂い"
+     ],
+     "elements": [
+      "E03"
+     ],
+     "expressions": [
+      "X03"
+     ],
+     "heading": "植物由来のやさしい鉄サプリ",
+     "body": "粒が小さくて飲みやすい／匂いを気にせず鉄分を摂取できそう",
+     "image_text": "",
+     "source": "両方",
+     "evidence": "",
+     "note": "",
+     "themes": "S06／S13／C07"
+    },
+    {
+     "no": 5,
+     "y": [
+      2700,
+      3130
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [
+      "飲みやすい"
+     ],
+     "unconfirmed": [
+      "胃のむかつき",
+      "鉄特有の匂い",
+      "小粒",
+      "乳酸菌",
+      "大豆イソフラボン",
+      "ビフィズス菌"
+     ],
+     "elements": [
+      "E05",
+      "E07"
+     ],
+     "expressions": [
+      "X01",
+      "X08"
+     ],
+     "heading": "大豆生まれの優しい鉄サプリ まめラボフェリチン鉄のこだわり",
+     "body": "胃のむかつきなどが発生しにくい／植物性由来で鉄特有のにおいがない／粒が7mmと小さく飲み込みやすい／腸内サポートの乳酸菌・大豆イソフラボン・ビフィズス菌",
+     "image_text": "",
+     "source": "画像",
+     "evidence": "",
+     "note": "",
+     "themes": "S13"
+    },
+    {
+     "no": 6,
+     "y": [
+      3130,
+      3440
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "権威づけ",
+     "consumer": [
+      "貯蔵鉄"
+     ],
+     "unconfirmed": [
+      "医師"
+     ],
+     "elements": [
+      "E04"
+     ],
+     "expressions": [
+      "X02"
+     ],
+     "heading": "山下真理子先生",
+     "body": "フェリチン鉄は別名「貯蔵鉄」。食生活から意識することが大切",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "",
+     "themes": "S06"
+    },
+    {
+     "no": 7,
+     "y": [
+      3540,
+      4040
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "特長",
+     "consumer": [],
+     "unconfirmed": [
+      "ライフステージ"
+     ],
+     "elements": [
+      "E16"
+     ],
+     "expressions": [],
+     "heading": "ていねいに、健やかに。",
+     "body": "“まめ”に生きる。家族・大切な人のライフステージの変化に合わせて",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "",
+     "themes": ""
+    },
+    {
+     "no": 8,
+     "y": [
+      4100,
+      5023
+     ],
+     "fv": "",
+     "display": "開いている",
+     "part_type": "購入導線・フッター",
+     "consumer": [],
+     "unconfirmed": [],
+     "elements": [
+      "E16"
+     ],
+     "expressions": [],
+     "heading": "NEWS・フッター",
+     "body": "自社オンラインストア受付終了のお知らせなど",
+     "image_text": "",
+     "source": "テキスト",
+     "evidence": "",
+     "note": "自社ECは終了。購入はモールのみ",
+     "themes": ""
+    }
+   ]
+  }
+ ],
+ "firecrawl_log": [
+  {
+   "stage": "取得（本文のみ）",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown",
+   "target": "L01",
+   "purpose": "仕様の層（商品DB）",
+   "result": "200",
+   "credits": 1
+  },
+  {
+   "stage": "取得（本文のみ）",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown",
+   "target": "L02",
+   "purpose": "仕様の層（商品DB）",
+   "result": "200",
+   "credits": 1
+  },
+  {
+   "stage": "取得（本文のみ）",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown",
+   "target": "まめラボ楽天（仕様）",
+   "purpose": "仕様の層（商品DB）",
+   "result": "200",
+   "credits": 1
+  },
+  {
+   "stage": "取得（画像つき）",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown+screenshot",
+   "target": "L01",
+   "purpose": "メッセージの層（パーツ）",
+   "result": "200",
+   "credits": 1
+  },
+  {
+   "stage": "取得（画像つき）",
+   "tool": "firecrawl_scrape",
+   "formats": "markdown+screenshot",
+   "target": "L02",
+   "purpose": "メッセージの層（パーツ）",
+   "result": "200",
+   "credits": 1
+  }
+ ]
+}
