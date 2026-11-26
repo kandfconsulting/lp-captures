@@ -27,3 +27,12 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
 - `tools/build_lp_parts_db.py`：`specs/<案件>/<日付>/lp_parts.json` から LPパーツDB（Excel）を作る。消費者の言葉は dictionary-jp のカテゴリ辞書、分類は dictionary-jp の `common/lp_elements.json` を読む
 - `specs/`：案件ごとのパーツ分解の結果（JSON）。Excel を作り直すときの元データ
 - 例：`specs/prior/20261124/lp_parts.json`（プリオール特設LPとグレイスワン商品ページ、32パーツ）
+
+## 事業者側DB・照合（スキル lm-business-db・lm-usp-match）の道具
+
+- `tools/build_business_db.py`：商品DB・ペルソナCEP・公式LPだけのパーツ（`lp_parts_nomall.json`）・biz.json から事業者側DB（Excel）を作る
+- `tools/usp_biz_sheet.py`：lm-usp-match の記入用シートに、テーマ別のLPパーツ・AIO・モールの行を足す
+- `tools/usp_flow4.py`：照合の出力に基本フローの4分類（守る／すぐ打てる／商品課題／差別化の余地）を足す
+- `tools/usp_price_both.py`：価格を「両方を並べる」で見るとき、判定（定期2回目以降）のほかに初回の1日あたりを参考として並べる。usp_flow4.py のあとに実行する
+- `tools/cep_reach.py`：CEP・選び方ごとのブランド到達率をペルソナCEPに足す
+- 例：`specs/mametetsu/20261126/`（レピールまめ鉄。作り直しの手順は同じフォルダの README.md）

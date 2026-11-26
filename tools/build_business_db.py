@@ -21,6 +21,9 @@ biz.json の形：
  "readme": [["項目", "内容"], ...]                                  # 説明シートに足す行（任意）
 }
 lp_parts.json のパーツには themes（"C03／S12" の形）を付けておく。
+<lp_parts.json> には公式のLP・商品ページだけのファイル（例 specs/mametetsu/20261126/lp_parts_nomall.json）を渡す。
+モールの商品ページはパーツに区切らず、biz.json の mall（モール_最小分析）で見る。モールのパーツ入りの lp_parts.json を渡すと、
+usp_biz_sheet.py の記入用シートにモールのパーツが出て、照合の方針（モールは最小分析だけ）とずれる。
 """
 import json, sys, os
 import pandas as pd, openpyxl
