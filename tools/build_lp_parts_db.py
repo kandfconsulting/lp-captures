@@ -70,8 +70,9 @@ def main(spec_p, dict_p, el_p, out_p):
     crops = os.path.join(os.path.dirname(os.path.abspath(out_p)), "crops"); os.makedirs(crops, exist_ok=True)
     E, X = el["elements"], el["expressions"]
 
-    # 消費者の言葉の一覧（辞書の選ぶ条件の語＋不安の分類名）
+    # 消費者の言葉の一覧（辞書の選ぶ条件の語＋悩み・目的の語＋不安の分類名）
     vocab = [(f"選ぶ条件：{g}", t) for g, ts in dic.get("choice_conditions", {}).items() for t in ts]
+    vocab += [(f"悩み・目的：{g}", t) for g, ts in dic.get("concerns_goals", {}).items() for t in ts]
     vocab += [("不安", a) for a in dic.get("anxiety", {})]
     known = {t for _, t in vocab}
 
