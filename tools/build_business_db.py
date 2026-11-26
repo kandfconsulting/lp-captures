@@ -3,7 +3,7 @@
   python3 tools/build_business_db.py <商品DB.xlsx> <ペルソナCEP.xlsx> <lp_parts.json> <dict.json> <lp_elements.json> <biz.json> <出力.xlsx>
 
 - メッセージ層：build_lp_parts_db.py の出力（切り抜き画像つきのパーツDB・比較シート）をそのまま土台にする
-- 仕様層：商品DB（lm-product-db の pdb.py の出力）のシートを値で写す（一覧・定義・検査・引き継ぎ情報は「仕様_」を頭に付ける）
+- 仕様層：商品DB（lm-product-db の pdb.py の出力）のシートを、名前を変えずに値で写す（lm-usp-match が商品DBとしてそのまま読める）
 - モール：biz.json の mall を「モール_最小分析」にする（商品名の言葉は辞書と自動で照合）
 - 第三者：ペルソナCEPの AIO_RAW・AIO_引用元 をテーマ（C・S）別に集計する（追加の取得なし）
 - 照合の下ごしらえ：biz.json の spec_themes（テーマごとの仕様の有無）× パーツの themes（LPで伝えているか）の参考分類
@@ -124,7 +124,7 @@ def main(pdb, per, spec_p, dict_p, elem_p, biz_p, out):
 
     src = openpyxl.load_workbook(pdb)
     for ws0 in src.worksheets:
-        ws1 = wb.create_sheet('仕様_' + ws0.title if ws0.title in ('一覧', '定義', '検査', '引き継ぎ情報') else ws0.title)
+        ws1 = wb.create_sheet(ws0.title)  # 名前は商品DBのまま（lm-usp-match がそのまま読む）
         for row in ws0.iter_rows(values_only=True): ws1.append(list(row))
         for c in ws1[1]: c.font, c.fill = H, FILL
         for i in range(1, ws1.max_column + 1): ws1.column_dimensions[get_column_letter(i)].width = 18
@@ -144,7 +144,7 @@ def main(pdb, per, spec_p, dict_p, elem_p, biz_p, out):
     add(wb, 'メッセージ_LPパーツ', parts)
     add(wb, '仕様_テーマ別', st.assign(テーマ名=st['テーマID'].map(names)))
     readme = [('このファイル', '事業者側DB。仕様（商品DB）・メッセージ（LPパーツDB）・モール・第三者（AIO）を1本にしたもの'),
-              ('仕様', '「仕様_一覧」〜「仕様_定義」は lm-product-db の pdb.py の出力そのもの。「仕様_テーマ別」はテーマごとの仕様の有無（人が商品DBの値から判定）'),
+              ('仕様', '「引き継ぎ情報」「一覧」〜「定義」は lm-product-db の pdb.py の出力そのもの（シート名も同じ）。「仕様_テーマ別」はテーマごとの仕様の有無（人が商品DBの値から判定）'),
               ('メッセージ', '「パーツDB_L..」（切り抜き画像つき）と比較シートは build_lp_parts_db.py の出力そのもの。公式のLP・商品ページだけを対象にする'),
               ('モール', '「モール_最小分析」。モールの商品ページはパーツに区切らず、商品名の言葉・サムネイル・価格・実績・レビュー・注意書きを1ページ1行で持つ'),
               ('第三者', '「第三者_AIO」。ペルソナCEPの AIO_RAW・AIO_引用元 をテーマ別に集計（追加の取得なし）'),
