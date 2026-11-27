@@ -2,7 +2,7 @@
 
   python3 tools/cep_reach.py <基本DB.xlsx> <ペルソナCEP.xlsx> <brands.tsv> <出力.xlsx>
 
-- 経路：基本DBの「経路_RAW」（ステップ1〜8）。語は KW対応（ペルソナCEP）でテーマID（C・S）に結ぶ
+- 経路：基本DBの「経路_RAW」（ステップ1〜8）のうち、起点区分が「カテゴリ」の経路だけ（自社・競合起点の経路は最初からブランドが出ていて到達率が膨らむため。lm-persona-cep の cep2.py・p2.py と同じ）。語は KW対応（ペルソナCEP）でテーマID（C・S）に結ぶ
 - ブランド：dictionary-jp の `export <カテゴリ> <案件> brands-tsv` の出力（区分：自社／自社他商品／競合、競合の種別：直接競合／量販）
 - テーマを通る経路：ステップのどこかにテーマの語がある経路。到達：その語より後のステップにブランドの表記がある
 - 出力：ペルソナCEPのコピーに「CEPの到達率」シートを足す（元のシートは変えない）
@@ -39,6 +39,10 @@ names = dict(zip(per['CEP']['ID'], per['CEP']['名前'])) | dict(zip(per['選び
 size = dict(zip(per['CEP']['ID'], per['CEP']['規模（合計検索数）'])) | dict(zip(per['選び方・手段の入口']['ID'], per['選び方・手段の入口']['規模（合計検索数）']))
 
 raw = pd.read_excel(dbf, sheet_name='経路_RAW')
+# カテゴリ起点の経路だけを数える（自社・競合起点の経路は最初からブランドが出ていて到達率が膨らむため。cep2.py・p2.py と同じ数え方）
+if '起点区分' in raw.columns:
+    n_all = len(raw); raw = raw[raw['起点区分'] == 'カテゴリ']
+    print(f'経路：カテゴリ起点 {len(raw)}本を使う（全{n_all}本のうち）')
 steps = [c for c in raw.columns if str(c).startswith('ステップ')]
 stat = {}
 for _, r in raw.iterrows():
@@ -83,6 +87,6 @@ for row in ws.iter_rows():
 ws.freeze_panes = 'C2'
 if '定義' in wb.sheetnames:
     d = wb['定義']
-    d.append(['CEPの到達率', 'テーマ（CEP・選び方）の語を通る経路のうち、その後のステップにブランドが出る割合。自社の取りこぼし＝競合（直接競合・量販）には届くが自社には届かない割合。ブランドは dictionary-jp から書き出した brands.tsv。経路は取得の上位分なので10本未満は参考'])
+    d.append(['CEPの到達率', 'テーマ（CEP・選び方）の語を通る経路のうち、その後のステップにブランドが出る割合。自社の取りこぼし＝競合（直接競合・量販）には届くが自社には届かない割合。ブランドは dictionary-jp から書き出した brands.tsv。経路はカテゴリ起点のものだけを数える。経路は取得の上位分なので10本未満は参考'])
 wb.save(outf)
 print(R[['ID', '名前', '経路本数（テーマを通る）', '自社に届く割合', '直接競合に届く割合', '量販に届く割合', '競合だけに届く割合（自社の取りこぼし）', '最初に届くブランド（上位3・本数）']].to_string(index=False))
