@@ -5,7 +5,7 @@
 - メッセージ層：build_lp_parts_db.py の出力（切り抜き画像つきのパーツDB・比較シート）をそのまま土台にする
 - 仕様層：商品DB（lm-product-db の pdb.py の出力）のシートを、名前を変えずに値で写す（lm-usp-match が商品DBとしてそのまま読める）
 - モール：biz.json の mall を「モール_最小分析」にする（商品名の言葉は辞書と自動で照合）
-- 第三者：ペルソナCEPの AIO_RAW・AIO_引用元 をテーマ（C・S）別に集計する（追加の取得なし）
+- 第三者：ペルソナCEPの AIO_RAW・AIO_引用元 をテーマ（C・S）別に集計する（追加の取得なし）。P7でAIOを足していなければ、その旨の1行だけを出す
 - 照合の下ごしらえ：biz.json の spec_themes（テーマごとの仕様の有無）× パーツの themes（LPで伝えているか）の参考分類
 
 biz.json の形：
@@ -79,7 +79,11 @@ def main(pdb, per, spec_p, dict_p, elem_p, biz_p, out):
     st = pd.DataFrame(biz['spec_themes'], columns=['テーマID'] + pids + ['根拠'])
 
     # 第三者（AIO）
-    raw = pd.read_excel(per, 'AIO_RAW'); cit = pd.read_excel(per, 'AIO_引用元')
+    sheets = pd.ExcelFile(per).sheet_names
+    if 'AIO_RAW' not in sheets or 'AIO_引用元' not in sheets:  # P7でAIOを足していない
+        raw = pd.DataFrame(columns=['KW', '単位ID', '言及ブランド']); cit = pd.DataFrame(columns=['KW', 'ドメイン', 'タイトルに出るブランド', '自社'])
+    else:
+        raw = pd.read_excel(per, 'AIO_RAW'); cit = pd.read_excel(per, 'AIO_引用元')
     cit['テーマID'] = cit['KW'].map(dict(zip(raw['KW'], raw['単位ID'])))
     has = lambda s, b: s.fillna('').str.contains(b, regex=False)
     rows = []
@@ -96,7 +100,7 @@ def main(pdb, per, spec_p, dict_p, elem_p, biz_p, out):
             r[f'引用元：{prods[p]}'] = n
         r['引用元の上位ドメイン'] = '／'.join(c['ドメイン'].value_counts().head(3).index)
         rows.append(r)
-    aio = pd.DataFrame(rows)
+    aio = pd.DataFrame(rows) if rows else pd.DataFrame([{'テーマID': '', 'テーマ名': 'ペルソナCEPにAIO（AIO_RAW）がないため集計していない'}])
 
     # 照合の下ごしらえ（参考）
     told = lambda p, t: any(t in str(x).split('／') for x in parts[parts['商品ID'] == p]['テーマID'])

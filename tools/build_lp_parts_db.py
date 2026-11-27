@@ -130,7 +130,8 @@ def main(spec_p, dict_p, el_p, out_p):
             cols += [f"{lp['id']} パーツ数", f"{lp['id']} 初出の順番", f"{lp['id']} FV内"]; widths += [10, 10, 8]
         header(ws, cols, widths)
         for i, (g, t) in enumerate(rows, 2):
-            put(ws, i, 1, g); put(ws, i, 2, t)
+            put(ws, i, 1, g); x = put(ws, i, 2, t)
+            if str(t).startswith("="): x.data_type = "s"  # 辞書の「=語」（語全体の一致）を数式にしない
             for k, lp in enumerate(spec["lps"]):
                 sh = f"'パーツDB_{lp['id']}'"; c0 = 3 + k * 3
                 crit = f'"*{SEP}"&$B{i}&"{SEP}*"'
