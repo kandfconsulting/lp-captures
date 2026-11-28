@@ -22,7 +22,8 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
 
 ## LPパーツDB（スキル lp-parts-db）の道具
 
-- `tools/ruler.py`：全画面スクリーンショットに目盛りを入れて分割し、パーツの境目（上端・下端のpx）を決める
+- `tools/blank_check.py`：全画面スクリーンショットの空白（ほぼ単色が200px以上続く部分）を調べて `<画像>.blank.json` に書く。空白が2割を超えたら終了コード3（撮影の失敗とみなす）
+- `tools/ruler.py`：全画面スクリーンショットに目盛りを入れて分割し、パーツの境目（上端・下端のpx）を決める。`<画像>.blank.json` があれば空白を省いて灰色の帯にする（目盛りは元画像のpxのまま）
 - `tools/contact_sheet.py`：切り抜き画像を一覧にして、境目のずれを確かめる
 - `tools/build_lp_parts_db.py`：`specs/<案件>/<日付>/lp_parts.json` から LPパーツDB（Excel）を作る。消費者の言葉は dictionary-jp のカテゴリ辞書、分類は dictionary-jp の `common/lp_elements.json` を読む
 - `specs/`：案件ごとのパーツ分解の結果（JSON）。Excel を作り直すときの元データ
