@@ -2,6 +2,10 @@
 
 Firecrawl で撮った LP のスクリーンショットを、Claude の作業環境から storage.googleapis.com に直接アクセスせずに受け取るための非公開リポジトリ。
 
+## 索引
+
+`INDEX.md` に、案件・日付ごとに画像と specs の有無をまとめている。main への push と毎日の cleanup のあとに GitHub Actions（index）が `tools/build_index.py` で作り直す（手で直さない）。
+
 ## 使い方
 
 1. `requests/<案件名>/<YYYYMMDD>/<名前>.txt` に、Firecrawl が返した画像URLを1行で書いて main に push する
