@@ -21,6 +21,14 @@ DICT_PROJECT = {
     "iore-gpu-server": "eole-gpu",
     "glamorouspats_20261201": "glamorous-pats",
 }
+# lp-captures の案件名 → lm-cases の案件フォルダ（違うものだけ。None＝なし）
+LM_CASES = {
+    "mametetsu": "lepeel-mametetsu",
+    "glamorouspats_20261201": "glamorous-pats",
+    "prior": None,
+    "graceone": None,
+    "ladire": None,
+}
 SKIP = {"capturetest"}
 KEEP_DAYS = 90
 
@@ -59,6 +67,7 @@ def rows():
             "case": case,
             "day": day,
             "dict": DICT_PROJECT.get(case, case),
+            "lmc": LM_CASES.get(case, case) or "—",
             "imgs": len(imgs),
             "until": until.isoformat() if imgs else "—",
             "specs": "・".join(specs_of(os.path.join(ROOT, "specs", case, day))) or "—",
@@ -80,10 +89,10 @@ def main():
          "| 言葉・ブランド・検索数 | dictionary-jp の INDEX.md（案件名は下の表の「辞書の案件」） |", "",
          f"## 案件と日付（{len(rs)}）", "",
          "画像は日付から90日で消えます（cleanup）。specs は消えません。", "",
-         "| 案件 | 日付 | 辞書の案件 | 画像 | 画像の保存期限 | specs |",
-         "|---|---|---|---|---|---|"]
+         "| 案件 | 日付 | 辞書の案件 | lm-cases の案件 | 画像 | 画像の保存期限 | specs |",
+         "|---|---|---|---|---|---|---|"]
     for r in rs:
-        L.append(f"| {r['case']} | {r['day']} | {r['dict']} | {r['imgs']} | {r['until']} | {r['specs']} |")
+        L.append(f"| {r['case']} | {r['day']} | {r['dict']} | {r['lmc']} | {r['imgs']} | {r['until']} | {r['specs']} |")
     L.append("")
     with open(out, "w", encoding="utf-8") as f:
         f.write("\n".join(L))

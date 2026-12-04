@@ -15,13 +15,13 @@
 
 画像は日付から90日で消えます（cleanup）。specs は消えません。
 
-| 案件 | 日付 | 辞書の案件 | 画像 | 画像の保存期限 | specs |
-|---|---|---|---|---|---|
-| iore-gpu-server | 20261202 | eole-gpu | 3 | 2027-03-02 | LPパーツ・事業者側DB・入力 |
-| glamorouspats_20261201 | 20261201 | glamorous-pats | 1 | 2027-03-01 | — |
-| glamorous-pats | 20261128 | glamorous-pats | 1 | 2027-02-26 | LPパーツ・事業者側DB・照合・入力 |
-| glamorous-pats | 20261127 | glamorous-pats | 5 | 2027-02-25 | LPパーツ・事業者側DB・照合 |
-| mametetsu | 20261126 | lepeel-mamatetsu | 4 | 2027-02-24 | LPパーツ・事業者側DB・照合 |
-| ladire | 20261125 | ladire | 1 | 2027-02-23 | LPパーツ |
-| prior | 20261124 | shiseido-prior | 1 | 2027-02-22 | LPパーツ |
-| graceone | 20261124 | shiseido-prior | 1 | 2027-02-22 | — |
+| 案件 | 日付 | 辞書の案件 | lm-cases の案件 | 画像 | 画像の保存期限 | specs |
+|---|---|---|---|---|---|---|
+| iore-gpu-server | 20261202 | eole-gpu | iore-gpu-server | 3 | 2027-03-02 | LPパーツ・事業者側DB・入力 |
+| glamorouspats_20261201 | 20261201 | glamorous-pats | glamorous-pats | 1 | 2027-03-01 | — |
+| glamorous-pats | 20261128 | glamorous-pats | glamorous-pats | 1 | 2027-02-26 | LPパーツ・事業者側DB・照合・入力 |
+| glamorous-pats | 20261127 | glamorous-pats | glamorous-pats | 5 | 2027-02-25 | LPパーツ・事業者側DB・照合 |
+| mametetsu | 20261126 | lepeel-mamatetsu | lepeel-mametetsu | 4 | 2027-02-24 | LPパーツ・事業者側DB・照合 |
+| ladire | 20261125 | ladire | — | 1 | 2027-02-23 | LPパーツ |
+| prior | 20261124 | shiseido-prior | — | 1 | 2027-02-22 | LPパーツ |
+| graceone | 20261124 | shiseido-prior | — | 1 | 2027-02-22 | — |
