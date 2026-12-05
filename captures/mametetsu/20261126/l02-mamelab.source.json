@@ -1,0 +1,12 @@
+{
+ "ブランド": "まめラボ",
+ "ページ": "ブランドサイト",
+ "URL": "https://mamelab.jp/",
+ "ページの種類": "ブランドトップ",
+ "取得元": "Firecrawl（specs の lp_parts から後で付けた。本文なし）",
+ "パーツ分解": "specs/mametetsu/20261126/lp_parts.json（L02）",
+ "案件": "mametetsu",
+ "撮影日": "2026-11-26",
+ "画像": "captures/mametetsu/20261126/l02-mamelab.png",
+ "保存日": "2026-12-05"
+}

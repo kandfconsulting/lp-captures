@@ -66,30 +66,28 @@ def rows():
     return out
 
 
-def lp_rows():
-    """specs/<案件>/<日付>/lp_parts*.json の LP ごとに、ブランド・ページ・URL・画像と撮影日を返す。"""
+def image_rows():
+    """captures の画像ごとに、元データ（<名前>.source.json）のブランド・ページ・URL・撮影日・本文の有無を返す。"""
     out = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "specs", "*", "*", "lp_parts*.json")), reverse=True):
-        case, day = f.split(os.sep)[-3:-1]
-        if case in SKIP:
+    for img in sorted(glob.glob(os.path.join(ROOT, "captures", "*", "*", "*")), reverse=True):
+        if not img.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
             continue
-        try:
-            d = json.load(open(f, encoding="utf-8"))
-        except (OSError, ValueError):
+        case, day, fn = img.split(os.sep)[-3:]
+        if case in SKIP or not re.fullmatch(r"\d{8}", day):
             continue
-        for lp in d.get("lps", []):
-            shot = lp.get("shot", "")
-            m = re.search(r"/(\d{8})/", shot)
-            out.append({"case": case, "day": day, "file": os.path.basename(f), "id": lp.get("id", ""),
-                        "brand": lp.get("brand", ""), "page": lp.get("page", ""), "url": lp.get("url", ""),
-                        "shot": shot or "—", "shot_day": datetime.datetime.strptime(m[1], "%Y%m%d").date().isoformat() if m else "—",
-                        "parts": len(lp.get("parts", []))})
-    seen, uniq = set(), []
-    for r in out:   # lp_parts.json と lp_parts_nomall.json に同じLPがあれば1行にする
-        k = (r["case"], r["day"], r["id"], r["url"])
-        if k not in seen:
-            seen.add(k); uniq.append(r)
-    return uniq
+        stem = os.path.splitext(img)[0]
+        m = {}
+        if os.path.exists(stem + ".source.json"):
+            try:
+                m = json.load(open(stem + ".source.json", encoding="utf-8"))
+            except ValueError:
+                m = {}
+        body = "・".join(k for k, e in (("md", ".md"), ("html", ".html")) if os.path.exists(stem + e)) or "—"
+        out.append({"case": case, "day": day, "img": f"captures/{case}/{day}/{fn}", "brand": m.get("ブランド", "—"),
+                    "page": m.get("ページ", "—") or "—", "url": m.get("URL", "—"),
+                    "shot": datetime.datetime.strptime(day, "%Y%m%d").date().isoformat(), "body": body,
+                    "parts": m.get("パーツ分解", "—")})
+    return out
 
 
 def main():
@@ -100,7 +98,7 @@ def main():
          "どこに何があるかだけを書いた一覧です。`python3 tools/build_index.py` で作り直します。手で直さないでください。", "",
          "## 読み方", "",
          "| 知りたいこと | 場所 |", "|---|---|",
-         "| LPの全画面画像 | captures/<案件>/<日付>/ |",
+         "| LPの全画面画像と元データ（出どころ・本文） | captures/<案件>/<日付>/ |",
          "| パーツ分解・事業者側DB・照合の元データ | specs/<案件>/<日付>/ |",
          "| 作り直しの手順 | specs/<案件>/<日付>/README.md |",
          "| 言葉・ブランド・検索数 | dictionary-jp の INDEX.md（案件名は下の表の「辞書の案件」） |", "",
@@ -110,13 +108,13 @@ def main():
          "|---|---|---|---|---|---|"]
     for r in rs:
         L.append(f"| {r['case']} | {r['day']} | {r['dict']} | {r['imgs']} | {r['shot']} | {r['specs']} |")
-    lr = lp_rows()
-    L += ["", f"## LPパーツのLP（{len(lr)}）", "",
-          "案件ごとに、パーツ分解したLPのブランドとURL。元は specs/<案件>/<日付>/lp_parts*.json。", "",
-          "| 案件 | 日付 | LP_ID | ブランド | ページ | URL | 画像 | 撮影日 | パーツ数 |",
-          "|---|---|---|---|---|---|---|---|---|"]
-    for r in lr:
-        L.append(f"| {r['case']} | {r['day']} | {r['id']} | {r['brand']} | {r['page']} | {r['url']} | {r['shot']} | {r['shot_day']} | {r['parts']} |")
+    ir = image_rows()
+    L += ["", f"## LP画像と元データ（{len(ir)}）", "",
+          "画像ごとの出どころ（ブランド・URL）と本文。元データは画像と同じフォルダの <名前>.source.json・<名前>.md（tools/save_source.py）。", "",
+          "| 案件 | 撮影日 | 画像 | ブランド | ページ | URL | 本文 | パーツ分解 |",
+          "|---|---|---|---|---|---|---|---|"]
+    for r in ir:
+        L.append(f"| {r['case']} | {r['shot']} | {r['img']} | {r['brand']} | {r['page']} | {r['url']} | {r['body']} | {r['parts']} |")
     L.append("")
     with open(out, "w", encoding="utf-8") as f:
         f.write("\n".join(L))

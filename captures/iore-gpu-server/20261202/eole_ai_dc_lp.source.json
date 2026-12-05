@@ -1,0 +1,12 @@
+{
+ "ブランド": "イオレ（自社）",
+ "ページ": "イオレ AIデータセンター事業 特設LP",
+ "URL": "https://ai-data-center.eole.co.jp/",
+ "ページの種類": "特設LP",
+ "取得元": "Firecrawl（specs の lp_parts から後で付けた。本文なし）",
+ "パーツ分解": "specs/iore-gpu-server/20261202/lp_parts.json（L01）",
+ "案件": "iore-gpu-server",
+ "撮影日": "2026-12-02",
+ "画像": "captures/iore-gpu-server/20261202/eole_ai_dc_lp.png",
+ "保存日": "2026-12-05"
+}

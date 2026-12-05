@@ -1,0 +1,12 @@
+{
+ "ブランド": "KLab",
+ "ページ": "KLab GPU AIクラウド 特設LP",
+ "URL": "https://klabgpu.cloud/",
+ "ページの種類": "特設LP",
+ "取得元": "Firecrawl（specs の lp_parts から後で付けた。本文なし）",
+ "パーツ分解": "specs/iore-gpu-server/20261202/lp_parts.json（L02）",
+ "案件": "iore-gpu-server",
+ "撮影日": "2026-12-02",
+ "画像": "captures/iore-gpu-server/20261202/klab_gpu_lp.png",
+ "保存日": "2026-12-05"
+}

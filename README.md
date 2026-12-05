@@ -12,6 +12,10 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
    - 案件名・名前は英数字と `-` `_` のみ（例：`requests/prior/20261124/allinone-lp.txt`）
 2. GitHub Actions（fetch-capture）が画像を取得し、`captures/<案件名>/<YYYYMMDD>/<名前>.png` に保存して、依頼ファイルを消す
 3. `git pull` で画像を受け取る。結果は `logs/<日付>.log` に OK / REJECT / FAIL で残る
+4. 元データを画像の隣に保存する：`python3 tools/save_source.py captures/<案件名>/<YYYYMMDD>/<名前> --brand <ブランド> --url <LPのURL> --page <ページ名> --page-type <種類> --md <Firecrawlのmarkdownを書いたファイル>`
+   - `<名前>.source.json`（ブランド・ページ・URL・ページの種類・撮影日・本文の場所）と `<名前>.md`（ページの本文）ができる。html も残すときは `--html`
+   - Firecrawl の取得は formats に markdown を入れておく（追加のクレジットはかからない）
+   - 2026-12-05 より前の画像は `--backfill` で specs の lp_parts から出どころだけを付けた（本文はない）
 
 ## 安全のための制限（Actions 側で強制）
 
