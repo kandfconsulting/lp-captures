@@ -4,7 +4,7 @@
 - lp_parts.json：公式LP2本・パーツ58（L01 35、L02 23）。themes は ペルソナCEP_グラマラスパッツ_20261128 のテーマID（C01〜C07・S01〜S06）に付け直した
 - biz.json：商品・テーマ別の仕様の有無
 - product_db.xlsx：商品DB（lmkit product_db 2026.11.26-pdb3）。入力は conf/（items.tsv・case.tsv・入力.xlsx）
-- 画像：captures/glamorous-pats/20261127/own_lp.png、captures/glamorous-pats/20261128/belmise_swh.png（90日で消える）
+- 画像：captures/glamorous-pats/20261127/own_lp.png、captures/glamorous-pats/20261128/belmise_swh.png（消さない）
 
 作り直し（リポジトリの直下で）:
 ```

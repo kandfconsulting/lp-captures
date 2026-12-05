@@ -4,7 +4,7 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
 
 ## 索引
 
-`INDEX.md` に、案件・日付ごとに画像と specs の有無をまとめている。main への push と毎日の cleanup のあとに GitHub Actions（index）が `tools/build_index.py` で作り直す（手で直さない）。
+`INDEX.md` に、案件・日付ごとに画像と specs の有無、パーツ分解したLPのブランド・URL・撮影日をまとめている。main への push のあとと毎日、GitHub Actions（index）が `tools/build_index.py` で作り直す（手で直さない）。
 
 ## 使い方
 
@@ -22,7 +22,8 @@ Firecrawl で撮った LP のスクリーンショットを、Claude の作業�
 
 ## 保存期間
 
-- cleanup が毎日、日付フォルダが90日より前の画像とログを削除する
+- 制限なし（2026-12-05 利用者が決定。以前の90日で消す cleanup はやめた）。画像は消さない
+- 撮影日は captures/<案件>/<日付>/ の日付。INDEX.md の「撮影日」と、LPごとの表（ブランド・URL・画像・撮影日）で分かる
 
 ## LPパーツDB（スキル lp-parts-db）の道具
 

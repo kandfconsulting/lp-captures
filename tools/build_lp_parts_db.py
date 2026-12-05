@@ -25,7 +25,7 @@ spec.json の形（キーはすべて必須。値がない項目は空文字か�
 }
 切り抜き画像は <出力.xlsx> と同じ場所の crops/ に保存する。
 """
-import json, os, sys
+import json, re, os, sys
 from PIL import Image as PImage
 from openpyxl import Workbook
 from openpyxl.drawing.image import Image as XImage
@@ -113,14 +113,16 @@ def main(spec_p, dict_p, el_p, out_p):
 
     # LP一覧
     ws = wb.create_sheet("LP一覧")
-    header(ws, ["LP_ID", "ブランド", "商品・ページ", "ページの種類", "URL", "スクリーンショット（lp-captures内）", "縦の長さ(px)", "パーツ数"],
-           [8, 22, 36, 12, 44, 42, 11, 9])
+    header(ws, ["LP_ID", "ブランド", "商品・ページ", "ページの種類", "URL", "スクリーンショット（lp-captures内）", "撮影日", "縦の長さ(px)", "パーツ数"],
+           [8, 22, 36, 12, 44, 42, 11, 11, 9])
     for r, lp in enumerate(spec["lps"], 2):
         h = PImage.open(shot_path(lp["shot"], base)).height
-        for c, v in enumerate([lp["id"], lp["brand"], lp["page"], lp["page_type"], lp["url"], lp["shot"], h], 1):
+        m = re.search(r"/(\d{4})(\d{2})(\d{2})/", lp["shot"])   # 撮影日＝captures/<案件>/<日付>/ の日付（画像は消さない）
+        day = f"{m[1]}-{m[2]}-{m[3]}" if m else ""
+        for c, v in enumerate([lp["id"], lp["brand"], lp["page"], lp["page_type"], lp["url"], lp["shot"], day, h], 1):
             put(ws, r, c, v)
-        ws.cell(row=r, column=7).number_format = "#,##0"
-        put(ws, r, 8, f"=COUNTA('パーツDB_{lp['id']}'!A:A)-1")
+        ws.cell(row=r, column=8).number_format = "#,##0"
+        put(ws, r, 9, f"=COUNTA('パーツDB_{lp['id']}'!A:A)-1")
 
     # 比較シート（消費者の言葉・LP訴求要素）
     def compare(title, rows, col_letter, extra_note):
